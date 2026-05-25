@@ -21,12 +21,12 @@ const allowedOrigins = [
 
 app.use(cors({
   origin: [
-    'https://vkr-cabinet-mirea.onrender.com'
+    'https://vkr-navigator.onrender.com'
   ],
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
-  allowedHeaders: ['Content-Type', 'Authorization']
+  allowedHeaders: ['Content-Type', 'Authorization'],
+  credentials: true
 }));
-app.options('*', cors());
 
 app.use(express.json());
 
